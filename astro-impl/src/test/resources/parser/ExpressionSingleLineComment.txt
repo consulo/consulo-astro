@@ -1,0 +1,23 @@
+AstroFile:ExpressionSingleLineComment.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+      PsiElement(XML_LBRACE)('{')
+      PsiWhiteSpace(' ')
+      PsiComment(END_OF_LINE_COMMENT)('// this is a comment } ha/ }\n')
+      PsiWhiteSpace(' ')
+      JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+        PsiElement(IDENTIFIER)('and')
+      PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.rbrace]
+        <empty list>
+      PsiWhiteSpace(' ')
+      JSBinaryExpressionImpl(BINARY_EXPRESSION)
+        JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+          PsiElement(IDENTIFIER)('here')
+        PsiWhiteSpace(' ')
+        PsiElement(IS_KEYWORD)('is')
+        PsiWhiteSpace(' ')
+        JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+          PsiElement(IDENTIFIER)('end')
+      PsiElement(XML_RBRACE)('}')

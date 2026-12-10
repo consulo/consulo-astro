@@ -1,0 +1,47 @@
+AstroFile:AutoCloseTableWithinExpression.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:table
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('table')
+      XmlToken:XML_TAG_END('>')
+      AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+        PsiElement(XML_LBRACE)('{')
+        PsiWhiteSpace(' ')
+        JSBinaryExpressionImpl(BINARY_EXPRESSION)
+          JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+            PsiElement(IDENTIFIER)('hasContent')
+          PsiWhiteSpace(' ')
+          PsiElement(ANDAND)('&&')
+          PsiWhiteSpace(' ')
+          HtmlTag:tr
+            XmlToken:XML_START_TAG_START('<')
+            XmlToken:XML_NAME('tr')
+            XmlToken:XML_TAG_END('>')
+            HtmlTag:td
+              XmlToken:XML_START_TAG_START('<')
+              XmlToken:XML_NAME('td')
+              XmlToken:XML_TAG_END('>')
+              XmlText
+                XmlToken:XML_DATA_CHARACTERS('12')
+              XmlToken:XML_END_TAG_START('</')
+              XmlToken:XML_NAME('td')
+              XmlToken:XML_TAG_END('>')
+            HtmlTag:td
+              XmlToken:XML_START_TAG_START('<')
+              XmlToken:XML_NAME('td')
+              XmlToken:XML_TAG_END('>')
+              XmlText
+                XmlToken:XML_DATA_CHARACTERS('14')
+              XmlToken:XML_END_TAG_START('</')
+              XmlToken:XML_NAME('td')
+              XmlToken:XML_TAG_END('>')
+            XmlToken:XML_END_TAG_START('</')
+            XmlToken:XML_NAME('tr')
+            XmlToken:XML_TAG_END('>')
+        PsiWhiteSpace(' ')
+        PsiElement(XML_RBRACE)('}')
+      XmlToken:XML_END_TAG_START('</')
+      XmlToken:XML_NAME('table')
+      XmlToken:XML_TAG_END('>')

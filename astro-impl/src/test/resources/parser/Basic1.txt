@@ -1,0 +1,46 @@
+AstroFile:Basic1.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(ASTRO:FRONTMATTER_SEPARATOR)('---')
+    AstroFrontmatterScript
+      PsiWhiteSpace('\n')
+      TypeScriptVarStatementImpl:VAR_STATEMENT
+        PsiElement(CONST_KEYWORD)('const')
+        PsiWhiteSpace(' ')
+        TypeScriptVariableDeclarationImpl(VARIABLE_DECLARATION)
+          TypeScriptBindingPatternImpl(BINDING_PATTERN)
+            PsiElement(IDENTIFIER)('a')
+          PsiWhiteSpace(' ')
+          PsiElement(EQ)('=')
+          PsiWhiteSpace(' ')
+          TypeScriptAdditiveExpressionImpl(ADDITIVE_EXPRESSION)
+            TypeScriptLiteralExpressionImpl(LITERAL_EXPRESSION)
+              PsiElement(NUMERIC_LITERAL)('12')
+            PsiWhiteSpace(' ')
+            PsiElement(MINUS)('-')
+            PsiWhiteSpace(' ')
+            TypeScriptLiteralExpressionImpl(LITERAL_EXPRESSION)
+              PsiElement(NUMERIC_LITERAL)('2')
+      PsiWhiteSpace('\n')
+    PsiElement(ASTRO:FRONTMATTER_SEPARATOR)('---')
+    PsiWhiteSpace('\n')
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:div
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('div')
+      XmlToken:XML_TAG_END('>')
+      XmlText
+        PsiWhiteSpace(' ')
+      AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+        PsiElement(XML_LBRACE)('{')
+        PsiWhiteSpace(' ')
+        JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+          PsiElement(IDENTIFIER)('a')
+        PsiWhiteSpace(' ')
+        PsiElement(XML_RBRACE)('}')
+      XmlText
+        PsiWhiteSpace(' ')
+      XmlToken:XML_END_TAG_START('</')
+      XmlToken:XML_NAME('div')
+      PsiErrorElement:[consulo.xml.XmlErrorLocalize@xml.parsing.closing.tag.is.not.done]
+        <empty list>

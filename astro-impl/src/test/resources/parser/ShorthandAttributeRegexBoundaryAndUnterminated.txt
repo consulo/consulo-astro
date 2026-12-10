@@ -1,0 +1,29 @@
+AstroFile:ShorthandAttributeRegexBoundaryAndUnterminated.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:a
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('a')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_ATTRIBUTE)
+        AstroEmbeddedExpression:ASTRO_SHORTHAND_ATTRIBUTE_EXPRESSION
+          PsiElement(XML_LBRACE)('{')
+          JSBinaryExpressionImpl(BINARY_EXPRESSION)
+            JSLiteralExpressionImpl(LITERAL_EXPRESSION)
+              PsiElement(STRING_LITERAL)('">"')
+            PsiWhiteSpace(' ')
+            PsiElement(DIV)('/')
+            PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.expression]
+              <empty list>
+          PsiElement(XML_RBRACE)('}')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_ATTRIBUTE)
+        AstroEmbeddedExpression:ASTRO_SHORTHAND_ATTRIBUTE_EXPRESSION
+          PsiElement(XML_LBRACE)('{')
+          JSRegExpLiteralExpressionImpl(REGEXP_LITERAL_EXPRESSION)
+            PsiElement(REGEXP_LITERAL)('/> fooBar>')
+          PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.rbrace]
+            <empty list>
+      PsiErrorElement:[consulo.xml.XmlErrorLocalize@tag.start.is.not.closed]
+        <empty list>

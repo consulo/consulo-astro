@@ -1,0 +1,23 @@
+AstroFile:TemplateLiteralInFrontmatter.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(ASTRO:FRONTMATTER_SEPARATOR)('---')
+    AstroFrontmatterScript
+      PsiWhiteSpace('\n')
+      TypeScriptVarStatementImpl:VAR_STATEMENT
+        PsiElement(CONST_KEYWORD)('const')
+        PsiWhiteSpace(' ')
+        TypeScriptVariableDeclarationImpl(VARIABLE_DECLARATION)
+          TypeScriptBindingPatternImpl(BINDING_PATTERN)
+            PsiElement(IDENTIFIER)('foo')
+          PsiWhiteSpace(' ')
+          PsiElement(EQ)('=')
+          PsiWhiteSpace(' ')
+          TypeScriptTemplateLiteralExpressionImpl(TEMPLATE_LITERAL_EXPRESSION)
+            PsiElement(BACKQUOTE)('`')
+            PsiElement(STRING_TEMPLATE_PART)('template')
+            PsiElement(BACKQUOTE)('`')
+        PsiElement(SEMICOLON)(';')
+      PsiWhiteSpace('\n')
+    PsiElement(ASTRO:FRONTMATTER_SEPARATOR)('---')
+    PsiElement(XML_PROLOG)
+      <empty list>

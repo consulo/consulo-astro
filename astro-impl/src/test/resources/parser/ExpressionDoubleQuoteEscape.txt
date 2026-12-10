@@ -1,0 +1,13 @@
+AstroFile:ExpressionDoubleQuoteEscape.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+      PsiElement(XML_LBRACE)('{')
+      PsiWhiteSpace(' ')
+      JSLiteralExpressionImpl(LITERAL_EXPRESSION)
+        PsiElement(STRING_LITERAL)('"This } is \" escaped and ' } "')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_RBRACE)('}')
+    PsiWhiteSpace(' ')
+    XmlToken:XML_DATA_CHARACTERS('outside')

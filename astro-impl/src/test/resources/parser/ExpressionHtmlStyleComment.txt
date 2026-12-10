@@ -1,0 +1,10 @@
+AstroFile:ExpressionHtmlStyleComment.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+      PsiElement(XML_LBRACE)('{')
+      PsiWhiteSpace(' ')
+      PsiComment(XML_STYLE_COMMENT)('<!-- this is a comment } ha -->')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_RBRACE)('}')

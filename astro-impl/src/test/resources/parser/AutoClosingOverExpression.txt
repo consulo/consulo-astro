@@ -1,0 +1,29 @@
+AstroFile:AutoClosingOverExpression.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:main
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('main')
+      XmlToken:XML_TAG_END('>')
+      XmlText
+        PsiWhiteSpace('\n  ')
+      HtmlTag:p
+        XmlToken:XML_START_TAG_START('<')
+        XmlToken:XML_NAME('p')
+        XmlToken:XML_TAG_END('>')
+        XmlText
+          XmlToken:XML_DATA_CHARACTERS('Foo')
+          PsiWhiteSpace('\n  ')
+        AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+          PsiElement(XML_LBRACE)('{')
+          HtmlTag:p
+            XmlToken:XML_START_TAG_START('<')
+            XmlToken:XML_NAME('p')
+            XmlToken:XML_TAG_END('>')
+            XmlText
+              XmlToken:XML_DATA_CHARACTERS('Bar')
+          PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.rbrace]
+            <empty list>
+      PsiErrorElement:[consulo.xml.XmlErrorLocalize@named.element.is.not.closed](main)
+        <empty list>

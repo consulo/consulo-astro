@@ -1,0 +1,91 @@
+AstroFile:JsxWithAndOperatorBroken1.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:table
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('table')
+      XmlToken:XML_TAG_END('>')
+      XmlText
+        PsiWhiteSpace('\n  ')
+      AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+        PsiElement(XML_LBRACE)('{')
+        JSCallExpressionImpl(CALL_EXPRESSION)
+          JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+            JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+              PsiElement(IDENTIFIER)('data')
+            PsiElement(DOT)('.')
+            PsiElement(IDENTIFIER)('map')
+          JSArgumentListImpl(ARGUMENT_LIST)
+            PsiElement(LPAR)('(')
+            JSParenthesizedExpressionImpl(PARENTHESIZED_EXPRESSION)
+              PsiElement(LPAR)('(')
+              JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+                PsiElement(IDENTIFIER)('wd')
+              PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.rparen]
+                <empty list>
+        PsiElement(COLON)(':')
+        JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+          PsiElement(IDENTIFIER)('any')
+        PsiElement(RPAR)(')')
+        PsiWhiteSpace(' ')
+        PsiElement(DARROW)('=>')
+        PsiWhiteSpace('\n    ')
+        HtmlTag:tr
+          XmlToken:XML_START_TAG_START('<')
+          XmlToken:XML_NAME('tr')
+          XmlToken:XML_TAG_END('>')
+          XmlText
+            PsiWhiteSpace('\n      ')
+          HtmlTag:td
+            XmlToken:XML_START_TAG_START('<')
+            XmlToken:XML_NAME('td')
+            XmlToken:XML_TAG_END('>')
+            JSEmbeddedContentImpl(EMBEDDED_EXPRESSION):EMBEDDED_EXPRESSION
+              PsiElement(XML_LBRACE)('{')
+              JSBinaryExpressionImpl(BINARY_EXPRESSION)
+                JSBinaryExpressionImpl(BINARY_EXPRESSION)
+                  JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+                    JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+                      PsiElement(IDENTIFIER)('wd')
+                    PsiElement(DOT)('.')
+                    PsiElement(IDENTIFIER)('wdir')
+                  PsiWhiteSpace(' ')
+                  PsiElement(NEQEQ)('!==')
+                  PsiWhiteSpace(' ')
+                  JSLiteralExpressionImpl(LITERAL_EXPRESSION)
+                    PsiElement(NULL_KEYWORD)('null')
+                PsiWhiteSpace(' ')
+                PsiElement(ANDAND)('&&')
+                PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.expression]
+                  <empty list>
+              PsiWhiteSpace(' ')
+              XmlToken:XML_END_TAG_START('</')
+              XmlToken:XML_NAME('i')
+              XmlToken:XML_TAG_END('>')
+              PsiElement(XML_RBRACE)('}')
+            XmlToken:XML_END_TAG_START('</')
+            XmlToken:XML_NAME('td')
+            XmlToken:XML_TAG_END('>')
+          XmlText
+            PsiWhiteSpace('\n      ')
+          HtmlTag:td
+            XmlToken:XML_START_TAG_START('<')
+            XmlToken:XML_NAME('td')
+            XmlToken:XML_TAG_END('>')
+            XmlToken:XML_END_TAG_START('</')
+            XmlToken:XML_NAME('td')
+            XmlToken:XML_TAG_END('>')
+          XmlText
+            PsiWhiteSpace('\n    ')
+          XmlToken:XML_END_TAG_START('</')
+          XmlToken:XML_NAME('tr')
+          XmlToken:XML_TAG_END('>')
+        PsiWhiteSpace('\n  ')
+        PsiElement(RPAR)(')')
+        PsiElement(XML_RBRACE)('}')
+      XmlText
+        PsiWhiteSpace('\n')
+      XmlToken:XML_END_TAG_START('</')
+      XmlToken:XML_NAME('table')
+      XmlToken:XML_TAG_END('>')

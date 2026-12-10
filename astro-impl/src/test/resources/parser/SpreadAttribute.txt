@@ -1,0 +1,30 @@
+AstroFile:SpreadAttribute.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+      PsiElement(XML_LBRACE)('{')
+      PsiWhiteSpace(' ')
+      HtmlTag:a
+        XmlToken:XML_START_TAG_START('<')
+        XmlToken:XML_NAME('a')
+        PsiWhiteSpace(' ')
+        PsiElement(XML_ATTRIBUTE)
+          JSEmbeddedContentImpl(EMBEDDED_EXPRESSION):EMBEDDED_EXPRESSION
+            PsiElement(XML_LBRACE)('{')
+            JavaScriptSpreadExpressionImpl(SPREAD_EXPRESSION)
+              PsiElement(DOT_DOT_DOT)('...')
+              JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+                PsiElement(IDENTIFIER)('url')
+            PsiElement(XML_RBRACE)('}')
+        XmlToken:XML_TAG_END('>')
+        JSEmbeddedContentImpl(EMBEDDED_EXPRESSION):EMBEDDED_EXPRESSION
+          PsiElement(XML_LBRACE)('{')
+          JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+            PsiElement(IDENTIFIER)('url')
+          PsiElement(XML_RBRACE)('}')
+        XmlToken:XML_END_TAG_START('</')
+        XmlToken:XML_NAME('a')
+        XmlToken:XML_TAG_END('>')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_RBRACE)('}')

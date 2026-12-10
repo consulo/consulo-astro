@@ -1,0 +1,59 @@
+AstroFile:AutoClosingNested.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+      PsiElement(XML_LBRACE)('{')
+      PsiWhiteSpace('\n ')
+      JSBinaryExpressionImpl(BINARY_EXPRESSION)
+        HtmlTag:p
+          XmlToken:XML_START_TAG_START('<')
+          XmlToken:XML_NAME('p')
+          XmlToken:XML_TAG_END('>')
+          XmlText
+            XmlToken:XML_DATA_CHARACTERS('Foo')
+            PsiWhiteSpace('\n ')
+          JSEmbeddedContentImpl(EMBEDDED_EXPRESSION):EMBEDDED_EXPRESSION
+            PsiElement(XML_LBRACE)('{')
+            PsiWhiteSpace('\n   ')
+            JSBinaryExpressionImpl(BINARY_EXPRESSION)
+              HtmlTag:p
+                XmlToken:XML_START_TAG_START('<')
+                XmlToken:XML_NAME('p')
+                XmlToken:XML_TAG_END('>')
+                XmlText
+                  XmlToken:XML_DATA_CHARACTERS('FooBar')
+                  PsiWhiteSpace('\n   ')
+              HtmlTag:p
+                XmlToken:XML_START_TAG_START('<')
+                XmlToken:XML_NAME('p')
+                XmlToken:XML_TAG_END('>')
+                XmlText
+                  XmlToken:XML_DATA_CHARACTERS('Bar')
+                  PsiWhiteSpace('\n   ')
+                XmlToken:XML_END_TAG_START('</')
+                XmlToken:XML_TAG_END('>')
+              PsiWhiteSpace('\n   ')
+              PsiElement(PLUS)('+')
+              PsiWhiteSpace(' ')
+              JSLiteralExpressionImpl(LITERAL_EXPRESSION)
+                PsiElement(NUMERIC_LITERAL)('12')
+            PsiWhiteSpace('\n ')
+            PsiElement(XML_RBRACE)('}')
+          XmlText
+            PsiWhiteSpace('\n ')
+        HtmlTag:p
+          XmlToken:XML_START_TAG_START('<')
+          XmlToken:XML_NAME('p')
+          XmlToken:XML_TAG_END('>')
+          XmlText
+            XmlToken:XML_DATA_CHARACTERS('Foo2')
+            PsiWhiteSpace('\n ')
+          XmlToken:XML_END_TAG_START('</')
+          XmlToken:XML_TAG_END('>')
+        PsiWhiteSpace('\n ')
+        PsiElement(PLUS)('+')
+        JSLiteralExpressionImpl(LITERAL_EXPRESSION)
+          PsiElement(NUMERIC_LITERAL)('12')
+      PsiWhiteSpace('\n')
+      PsiElement(XML_RBRACE)('}')

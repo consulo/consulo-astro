@@ -1,0 +1,21 @@
+AstroFile:AttributeExpressionSingleLineCommentBoundary.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:a
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('a')
+      PsiWhiteSpace(' ')
+      PsiElement(XML_ATTRIBUTE)
+        XmlToken:XML_NAME('foo')
+        XmlToken:XML_EQ('=')
+        PsiElement(XML_ATTRIBUTE_VALUE)
+          AstroEmbeddedExpression:ASTRO_ATTRIBUTE_EXPRESSION
+            PsiElement(XML_LBRACE)('{')
+            PsiComment(END_OF_LINE_COMMENT)('// comment }\n')
+            JSReferenceExpressionImpl(REFERENCE_EXPRESSION)
+              PsiElement(IDENTIFIER)('end')
+            PsiElement(XML_RBRACE)('}')
+      XmlToken:XML_TAG_END('>')
+      PsiErrorElement:[consulo.xml.XmlErrorLocalize@named.element.is.not.closed](a)
+        <empty list>

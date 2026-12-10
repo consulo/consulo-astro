@@ -1,0 +1,17 @@
+AstroFile:RawTextUnclosedBrace.astro
+  PsiElement(HTML_DOCUMENT)
+    PsiElement(XML_PROLOG)
+      <empty list>
+    HtmlTag:title
+      XmlToken:XML_START_TAG_START('<')
+      XmlToken:XML_NAME('title')
+      XmlToken:XML_TAG_END('>')
+      AstroEmbeddedExpression:ASTRO_EMBEDDED_EXPRESSION
+        PsiElement(XML_LBRACE)('{')
+        PsiErrorElement:[consulo.javascript.JavaScriptLocalize@javascript.parser.message.expected.expression]
+          <empty list>
+        XmlToken:XML_END_TAG_START('</')
+        XmlToken:XML_NAME('title')
+        XmlToken:XML_TAG_END('>')
+      PsiErrorElement:[consulo.xml.XmlErrorLocalize@named.element.is.not.closed](title)
+        <empty list>
