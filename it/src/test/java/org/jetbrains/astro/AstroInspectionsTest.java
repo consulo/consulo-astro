@@ -4,10 +4,10 @@ import consulo.application.ReadAction;
 import consulo.it.AllowLogError;
 import consulo.it.CodeInsightTestFixture;
 import consulo.it.HeadlessProjectExtension;
+import consulo.it.HighlightFix;
 import consulo.language.editor.impl.internal.inspection.scheme.InspectionProfileImpl;
 import consulo.language.editor.inspection.InspectionTool;
 import consulo.language.editor.inspection.scheme.InspectionProjectProfileManager;
-import consulo.language.editor.intention.IntentionAction;
 import consulo.language.editor.rawHighlight.HighlightInfo;
 import consulo.language.psi.PsiDocumentManager;
 import consulo.language.psi.PsiFile;
@@ -125,21 +125,21 @@ public class AstroInspectionsTest {
         enable(fixture, List.of(AstroMissingComponentImportInspection.class));
         Project project = fixture.getProject();
         PsiFile file = fixture.configureByText("Page.astro", text);
-        List<IntentionAction> actions = new ArrayList<>();
+        List<HighlightFix> fixes = new ArrayList<>();
         for (HighlightInfo info : fixture.doHighlighting()) {
             if (file.getText().substring(info.getStartOffset(), info.getEndOffset()).equals(problemText)
                 && String.valueOf(info.getDescription().get()).contains(MESSAGE)) {
-                info.forEachQuickFix((action, range) -> {
-                    if (action.getText().get().contains("import.component") && !actions.contains(action)) {
-                        actions.add(action);
+                for (HighlightFix fix : fixture.getFixes(info)) {
+                    if (fix.getText().get().contains("import.component") && !fixes.contains(fix)) {
+                        fixes.add(fix);
                     }
-                });
+                }
             }
         }
-        assertEquals(1, actions.size(), "fixes of " + problemText + ": " + actions);
-        IntentionAction action = actions.get(0);
+        assertEquals(1, fixes.size(), "fixes of " + problemText + ": " + fixes);
+        HighlightFix fix = fixes.get(0);
         project.getUIAccess().giveAndWait(() -> CommandProcessor.getInstance().newCommand().project(project).inWriteAction().run(() -> {
-            action.invoke(project, null, file);
+            fix.apply();
             PsiDocumentManager.getInstance(project).commitAllDocuments();
         }));
         return ReadAction.compute(file::getText);
